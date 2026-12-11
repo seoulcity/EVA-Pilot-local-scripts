@@ -15,7 +15,7 @@ private_names.py
 __pycache__/
 *.pyc
 .DS_Store
-local_llm/llama.cpp/
-local_llm/models/
-prompt_v2_emotions.json
-prompt_v3_emotions.json
+servers/local_llm/llama.cpp/
+servers/local_llm/models/
+prompts/prompt_v2_emotions.json
+prompts/prompt_v3_emotions.json
