@@ -1,0 +1,17 @@
+Before you choose a label, test the strongest candidate passage. Code an emotion only if all three hold:
+1. Feeling in the words. The passage carries a marker of feeling: an exclamation, an intensifier, an evaluative word (weird, odd, crazy, cool, annoying), an explicit "I wonder" or "I want to see", or a pressing or repeated question. A question that only asks for information or procedure, an "I'm not sure" or a report that something is not working is not a feeling by itself. One exception, from the Curiosity definition: a question or stated intention that seeks to understand the data, the phenomenon or a concept (why a value is what it is, what a result means, how two things relate, what will happen) is Curiosity and needs no further marker.
+2. Epistemic object. The feeling is about the data, a reading, the phenomenon, or how to understand them. It is not about operating the app, connecting the device, a slip ("whoops", "I forgot"), the amount of work, grades or being done.
+3. Not routine. The passage is more than routine task talk.
+
+Common false alarms. Code these NULL unless a marker of feeling is present:
+- Questions that ask for a name, an option, the next step or logistics, or a suggestion phrased as a question. (Questions that seek to understand the data or a concept are not false alarms; see test 1.)
+- Calm troubleshooting: describing an error message, a connection problem or a zero reading, and the steps taken.
+- Flat uncertainty or checking ("I don't know if...", "wait... oh yeah").
+- Slips and self-corrections.
+- General positive remarks about the activity or the class, and talk by a teacher or researcher.
+
+Do not choose an emotion because a quote could fit a definition. If the only evidence is a procedural question or flat uncertainty, the answer is NULL. Do not overcorrect either: a short clip can carry a clear emotion in one exclamation ("We did it!", "That's crazy").
+
+When an emotion is present, choose by what the student does with the gap: reacts to something unexpected (Surprise), wants to find out (Curiosity), cannot make sense of it (Confusion). Worry about health or safety linked to the air or the data is Anxiety, even when it is worded as a question or as surprise.
+
+In your answer, fill in check before reason and label: feeling_marker (true if test 1 holds), epistemic_object (true if test 2 holds), routine_talk (true if the passage is routine task talk). If feeling_marker or epistemic_object is false, or routine_talk is true, the label must be NULL.

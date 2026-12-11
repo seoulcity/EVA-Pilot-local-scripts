@@ -1,0 +1,21 @@
+# Student data, coder notes, names, model answers and model files stay out of version control.
+data/
+results/
+output/
+models/
+private_names.py
+.env
+*.mp4
+*.xlsx
+*.docx
+*.jsonl
+*.gguf
+*.log
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+local_llm/llama.cpp/
+local_llm/models/
+prompt_v2_emotions.json
+prompt_v3_emotions.json
